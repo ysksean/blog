@@ -1,0 +1,12 @@
+baseURL = "https://ysksean.vercel.app/"
+languageCode = "ko-kr"
+title = "sean-blog"
+theme = "PaperMod"
+
+[params]
+  author = "YuShin Kim"
+  description = "개발 블로그"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  defaultTheme = "auto"
